@@ -1,0 +1,75 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependency folders
+node_modules/
+venv/
+env/
+__pycache__/
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.sqlite3
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Build folders
+dist/
+build/
+out/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+
+# Coverage / testing
+coverage/
+.coverage
+htmlcov/
+
+# Mac/Linux hidden files
+.*.swp
+
+# Next.js / React
+.next/
+.cache/
+
+# Flask / FastAPI
+instance/
+*.db
+
+# Uploads (if your app stores files)
+uploads/
+media/
+
+# Docker
+*.pid
+*.seed
+*.pid.lock
+
+# Misc
+*.bak
+*.orig
