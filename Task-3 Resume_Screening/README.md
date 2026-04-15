@@ -169,7 +169,7 @@ LANGCHAIN_TRACING_V2=true
 ### 1. Clone the Repository
 
 ```bash
-git clone "......"
+git clone "https://github.com/Anharo/IN226027902_GEN_AI"
 cd Resume_Screening
 ```
 
